@@ -1,14 +1,9 @@
 # Training parsing
 
+<!-- TECH_STACK:START layout="inline" -->
+<!-- TECH_STACK:END -->
+
 Practicum Training Parsing is a collection of Python scripts for web scraping, HTTP request caching, regular expressions, and command-line argument parsing.
-
-## TECH STACK
-
-![Python](https://img.shields.io/badge/python-black?style=for-the-badge&logo=python&logoColor=ffdd54)
-![BeautifulSoup4](https://img.shields.io/badge/requests-black?style=for-the-badge&logoColor=#005FAD)
-![LXML](https://img.shields.io/badge/xml-black?style=for-the-badge&logo=xml&logoColor=#005FAD)
-![SQLite](https://img.shields.io/badge/SQLite-black?style=for-the-badge&logo=sqlite&logoColor=blue)
-![Git](https://img.shields.io/badge/git-black.svg?style=for-the-badge&logo=git&logoColor=orange)
 
 ## Project Structure
 
